@@ -1,0 +1,3 @@
+Deploy.sh is a Custom Shellscript file...
+It is used to automate the software deployment process
+
